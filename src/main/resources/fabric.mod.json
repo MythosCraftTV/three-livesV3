@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "three_lives",
+	"version": "${version}",
+	"name": "Three Lives",
+	"description": "Jeder Spieler hat 3 Herzen. Wer im Kampf stirbt, verliert eines.",
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.threelives.ThreeLivesMod"]
+	},
+	"mixins": ["three_lives.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
