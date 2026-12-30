@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "com.example.threelives.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": ["DisconnectMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
